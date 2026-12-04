@@ -10,9 +10,10 @@
     "semantic-release": "^25.0.2"
   },
   "overrides": {
-    "tar": "^7.5.3",
-    "cross-spawn": "^7.0.6",
-    "brace-expansion": "^2.0.2",
-    "npm": ">=11.18.0"
-  }
+    "cross-spawn": "^7.1.0",
+    "brace-expansion": "^2.0.2"
+  },
+  "workspaces": [
+    ".github/npm-publish-disabled"
+  ]
 }
